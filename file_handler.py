@@ -32,9 +32,6 @@ def read_csv_file(file_path, dtypes:dict):
         return data
 
         
-
-    pass
-
 def read_dtype(file_path):
     """
     Read a CSV file containing column names and their data types.
@@ -56,9 +53,7 @@ def read_dtype(file_path):
             dtypes[column_name] = data_type
 
         return dtypes
-        
-    pass
-            
+                    
 def write_file(file_path, data:dict):
     """
     Write a data dictionary to a CSV file.
@@ -83,4 +78,4 @@ def write_file(file_path, data:dict):
                     row.append(str(value[i]))
             file.write(','.join(row) + '\n')
             
-    pass
+            
